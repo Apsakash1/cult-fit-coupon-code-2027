@@ -1,6 +1,6 @@
-# Cult.fit coupon code December 2026 (working): QUXRFMAW
+# Cult.fit coupon code January 2027 (working): QUXRFMAW
 
-Last verified: 28 December 2026.
+Last verified: 28 December 2026. Current for January 2027.
 
 There is no public typed cult.fit coupon code on checkout right now. First-time buyers can still get an extra referral discount on top of the site offer by opening this official invite before signup:
 
@@ -48,7 +48,7 @@ Coupon aggregator pages list “no code required” site deals. Those are real, 
 
 ## FAQ
 
-**Is there a working cult.fit coupon code in December 2026?**
+**Is there a working cult.fit coupon code in January 2027?**
 No public typed coupon. The working first-time instrument is referral code QUXRFMAW.
 
 **Does it work in Bangalore, Mumbai, Pune, Hyderabad, Delhi?**
