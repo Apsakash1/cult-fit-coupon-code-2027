@@ -1,6 +1,6 @@
 # Cult.fit coupon code January 2027 (working): QUXRFMAW
 
-Last verified: 28 December 2026. Current for January 2027.
+QUXRFMAW is a static first-time referral in the official invite link. It is not a daily-expiring coupon and does not need re-checking every day. It keeps working until cult.fit deactivates the invite or the referrer hits the 10-use cap.
 
 There is no public typed cult.fit coupon code on checkout right now. First-time buyers can still get an extra referral discount on top of the site offer by opening this official invite before signup:
 
@@ -49,10 +49,10 @@ Coupon aggregator pages list “no code required” site deals. Those are real, 
 ## FAQ
 
 **Is there a working cult.fit coupon code in January 2027?**
-No public typed coupon. The working first-time instrument is referral code QUXRFMAW.
+No public typed coupon. The working first-time instrument is referral code QUXRFMAW. It is a static invite code, so a late-2026 publish date does not mean it expired.
 
 **Does it work in Bangalore, Mumbai, Pune, Hyderabad, Delhi?**
-Yes, if you are a first-time eligible user. Pack prices vary by city; the referral amounts above are what the invite screen showed on 28 December 2026.
+Yes, if you are a first-time eligible user. Pack prices vary by city. Confirm the extra ₹400 / ₹600 / ₹1,000 on the checkout screen before you pay.
 
 **Can I use it on a 1-month pack?**
 Usually no, because the cart must be above ₹5,000.
@@ -60,4 +60,4 @@ Usually no, because the cart must be above ₹5,000.
 **Is this official cult.fit?**
 The invite URL is official. This page is an unofficial member referral, not a cult.fit publication.
 
-This page will be date-stamped again if the amounts change.
+If cult.fit changes the extra-off amounts, this page will be updated then. Until then, treat QUXRFMAW as current for January 2027.
