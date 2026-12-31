@@ -8,6 +8,7 @@ There is no public typed cult.fit coupon code on checkout on 1 January 2027. Fir
 **Invite link:** https://www.cult.fit/referral/invite?referralCode=QUXRFMAW
 
 Pages: https://apsakash1.github.io/cult-fit-coupon-code-2027/
+Video: https://youtu.be/XSfIEdhKv20
 
 ## Discount (first cultpass only, cart above ₹5,000)
 
